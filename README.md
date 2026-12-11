@@ -8,6 +8,20 @@ transaction, period statements (week / month / year), a debt-payoff plan,
 proactive insights, and an AI advisor that answers questions grounded in your
 actual numbers.
 
+## Screenshots
+
+<img src="docs/screenshots/home.png" alt="Clarity overview on desktop" width="640" />&nbsp;<img src="docs/screenshots/home-mobile.png" alt="Clarity overview on mobile" width="180" />
+
+| Activity | Reports |
+|---|---|
+| <img src="docs/screenshots/activity.png" alt="Activity page" /> | <img src="docs/screenshots/reports.png" alt="Reports page" /> |
+| **Accounts** | **Plan** |
+| <img src="docs/screenshots/accounts.png" alt="Accounts page" /> | <img src="docs/screenshots/plan.png" alt="Debt payoff plan" /> |
+| **Advisor** | |
+| <img src="docs/screenshots/advisor.png" alt="AI advisor" /> | |
+
+<sub>Shown with no bank accounts connected, so balances read $0.</sub>
+
 ## Pages
 
 | Page          | What it shows                                                                 |
